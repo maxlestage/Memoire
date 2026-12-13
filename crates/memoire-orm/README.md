@@ -1,4 +1,4 @@
-[![Memoire ORM: the blazing-fast, pure-Rust ORM](https://raw.githubusercontent.com/maxlestage/Memoire/master/site/static/og-image.jpg)](https://memoire-7f4525f1fdaf.herokuapp.com/)
+[![Memoire ORM: the blazing-fast, pure-Rust ORM](https://raw.githubusercontent.com/maxlestage/Memoire/master/site/static/og-image.jpg)](https://memoire-fxo6.onrender.com/)
 
 # Memoire ORM
 
@@ -142,4 +142,4 @@ to the author, as the license states.
 ## Credits
 
 Designed and developed by Maxime Nathan Lestage,
-as part of one family of Rust projects: [Active](https://active-c1883a966650.herokuapp.com/), [Vitesse](https://vitesse-f16135654c3d.herokuapp.com/), [Securite](https://securite-2db4c1994be7.herokuapp.com/), [Memoire](https://memoire-7f4525f1fdaf.herokuapp.com/) and [Paquets](https://paquets-90dfc06b6fea.herokuapp.com/).
+as part of one family of Rust projects: [Active](https://active-w461.onrender.com/), [Vitesse](https://vitesse-6iu6.onrender.com/), [Securite](https://securite-kzei.onrender.com/), [Memoire](https://memoire-fxo6.onrender.com/) and [Paquets](https://paquets.onrender.com/).

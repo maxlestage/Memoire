@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Memoire ORM: the blazing-fast, pure-Rust ORM](https://raw.githubusercontent.com/maxlestage/Memoire/master/site/static/og-image.jpg)](https://memoire-7f4525f1fdaf.herokuapp.com/)
+[![Memoire ORM: the blazing-fast, pure-Rust ORM](https://raw.githubusercontent.com/maxlestage/Memoire/master/site/static/og-image.jpg)](https://memoire-fxo6.onrender.com/)
 
 # Memoire ORM
 
@@ -159,12 +159,12 @@ Dockerfile, heroku.yml             Docker image (Heroku container stack, any Doc
 
 ## The website
 
-The presentation site is written in Rust with [Active](https://active-c1883a966650.herokuapp.com/):
+The presentation site is written in Rust with [Active](https://active-w461.onrender.com/):
 a small Rust server renders every page (complete SEO tags, in English, French and Spanish),
 and only the interactive parts (the playground, the code tabs, the docs search) wake up in the
 browser as WebAssembly. The playground runs the real in-memory engine in your browser. The site
 is a PWA: install it on your phone's home screen, and once opened it keeps working offline,
-playground included. It is served by Heroku only, at <https://memoire-7f4525f1fdaf.herokuapp.com/>; the same server can also
+playground included. It is served by Heroku only, at <https://memoire-fxo6.onrender.com/>; the same server can also
 export the whole site as static files, which the CI checks.
 
 ```bash
@@ -224,4 +224,4 @@ to the author, as the license states.
 ## Credits
 
 Designed and developed by Maxime Nathan Lestage,
-as part of one family of Rust projects: [Active](https://active-c1883a966650.herokuapp.com/), [Vitesse](https://vitesse-f16135654c3d.herokuapp.com/), [Securite](https://securite-2db4c1994be7.herokuapp.com/), [Memoire](https://memoire-7f4525f1fdaf.herokuapp.com/), [Nuage DB](https://github.com/maxlestage/Nuage) and [Paquets](https://paquets-90dfc06b6fea.herokuapp.com/).
+as part of one family of Rust projects: [Active](https://active-w461.onrender.com/), [Vitesse](https://vitesse-6iu6.onrender.com/), [Securite](https://securite-kzei.onrender.com/), [Memoire](https://memoire-fxo6.onrender.com/), [Nuage DB](https://github.com/maxlestage/Nuage) and [Paquets](https://paquets.onrender.com/).

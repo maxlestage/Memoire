@@ -298,7 +298,7 @@ project adheres to [Semantic Versioning](https://semver.org/).
 - Credits: Solidify joins the projects linked by the README, the license and the website's
   footer.
 - `memoire_orm::VERSION`, the version of the crate.
-- The website is rewritten with [Active](https://active-c1883a966650.herokuapp.com/) (it was a
+- The website is rewritten with [Active](https://active-w461.onrender.com/) (it was a
   client-side WebAssembly app prerendered at build time): a Rust server renders every page
   with complete SEO tags (title, description, canonical, `hreflang`, Open Graph, Twitter,
   JSON-LD, sitemap) in English, French and Spanish (`/en/`, `/fr/`, `/es/`), the

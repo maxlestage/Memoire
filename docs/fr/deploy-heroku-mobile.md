@@ -44,7 +44,7 @@ Ce qui se passe en coulisses :
 
 - `app.json` décrit l'application pour Heroku : son nom et sa description, la stack **heroku-26** avec le buildpack **emk/rust** ([heroku-buildpack-rust](https://elements.heroku.com/buildpacks/emk/heroku-buildpack-rust)), un dyno `web` de taille *Basic* et le réglage `RUST_LOG`.
 - `RustConfig` configure le buildpack : il installe la version de Rust fixée dans ce fichier (la même que dans le `Dockerfile`), saute sa propre compilation (`RUST_SKIP_BUILD=1`) et lance `heroku-build.sh` à la place.
-- `heroku-build.sh` compile le serveur web du site, écrit en Rust avec [Active](https://active-c1883a966650.herokuapp.com/), dans `site/` avec `cargo build --release --locked`. Le serveur rend chaque page et embarque la documentation. Il construit ensuite le paquet du navigateur dans `site/pkg` : les parties interactives et le moteur en mémoire du bac à sable, compilés en WebAssembly avec `wasm-bindgen`.
+- `heroku-build.sh` compile le serveur web du site, écrit en Rust avec [Active](https://active-w461.onrender.com/), dans `site/` avec `cargo build --release --locked`. Le serveur rend chaque page et embarque la documentation. Il construit ensuite le paquet du navigateur dans `site/pkg` : les parties interactives et le moteur en mémoire du bac à sable, compilés en WebAssembly avec `wasm-bindgen`.
 - `Procfile` indique à Heroku comment démarrer le processus `web` : `web: SITE_DIR=site exec site/target/release/memoire-site`.
 
 Le `Dockerfile` et `heroku.yml` sont toujours là : ils construisent le même site sous forme d'image Docker, pour la stack **container** de Heroku (méthode 2 avec `HEROKU_BUILD` réglé sur `docker`) ou tout autre hôte Docker.
