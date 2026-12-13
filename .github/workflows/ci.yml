@@ -223,7 +223,7 @@ jobs:
 
   # Pull requests targeting master are merged automatically once every check
   # is green. Merges made with GITHUB_TOKEN do not start new workflows, so the
-  # Heroku deployment and the release of a new version are triggered explicitly
+  # release of a new version is triggered explicitly
   # afterwards.
   auto-merge:
     name: Auto-merge into master
@@ -244,10 +244,6 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PR_URL: ${{ github.event.pull_request.html_url }}
         run: gh pr merge "$PR_URL" --squash --delete-branch
-      - name: Trigger the Heroku deployment
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: gh workflow run deploy-heroku.yml --ref master --repo "$GITHUB_REPOSITORY"
       - name: Release a new version (tag, GitHub release, crates.io)
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
